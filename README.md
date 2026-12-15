@@ -11,6 +11,7 @@ Building software across AI products, developer tooling, backend infrastructure 
 | Project | Focus | |
 | --- | --- | --- |
 | [Aveexia](https://aveexia.com) | Multi-tenant AI customer service | [Case](https://abdihersii.vercel.app/projects/vexai?lang=en) |
+| [Klart Hemma](https://abdihersii.vercel.app/projects/klart-hemma?lang=en) | Client website, design and service discovery | [Case](https://abdihersii.vercel.app/projects/klart-hemma?lang=en) |
 | [Cohmi](https://abdihersii.vercel.app/projects/cohmi?lang=en) | Human/agent collaboration, realtime state, MCP | [Case](https://abdihersii.vercel.app/projects/cohmi?lang=en) |
 | [npgot](https://github.com/Abdihersii/npgot) | OpenAPI-to-MCP developer tool | [Demo](https://abdihersii.github.io/npgot/) |
 | [Agent Permit](https://github.com/Abdihersii/agent-permit) | Experimental Ed25519 task-scoped permissions | [Code](https://github.com/Abdihersii/agent-permit) |

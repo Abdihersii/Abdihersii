@@ -2,45 +2,55 @@
 
 **Fullstack & AI Systems Engineer · Malmö, Sweden**
 
-I build end-to-end software: AI agents, developer tooling, APIs, integrations and the interfaces people use to operate them. My focus is on making complex systems understandable, testable and safe to use.
+I build end-to-end software: AI platforms, developer tooling, backend infrastructure, algorithms and the interfaces people use to operate them. My focus is on making complex systems understandable, testable and safe to use.
 
 [Portfolio](https://abdihersii.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdirahman-hersi-10a0891b0) · [Email](mailto:Abdirahmanhersi77@icloud.com)
 
-## Selected engineering work
+## Featured engineering work
 
-| Project | What it demonstrates | Access |
+| Project | Engineering focus | Explore |
 | --- | --- | --- |
-| [Aveexia](https://aveexia.com) | Multi-tenant AI customer service, conversation orchestration, human handoff and commerce integrations | Product website · private source |
-| [npgot](https://github.com/Abdihersii/npgot) | Browser-based OpenAPI-to-MCP generator with deterministic tool ranking, Zod contracts and action risk classification | Public source |
-| [NOEMA](https://github.com/Abdihersii/Noema) | Deterministic procedural landscapes, Canvas 2D animation and opt-in Web Audio synthesis, with no runtime dependencies | [Live demo](https://abdihersii.github.io/Noema/) · MIT |
-| [TyraKök](https://www.tyrakok.se) | Client website, conditional lead qualification and workflow integration | Client website · private source |
-| [The Photo Repository](https://github.com/Abdihersii/fed24-api-uppgift-1-Abdihersii) | REST API, relational data modeling and input validation | Public coursework |
-| [Cinema Index](https://github.com/Abdihersii/fed24-js2-uppgift-2-Abdihersii) | API-driven React interface, query caching and asynchronous states | Public coursework |
-| [Galactic Archive](https://github.com/Abdihersii/fed24-js2-uppgift-1-Abdihersii) | Typed frontend, API integration and responsive navigation | Public coursework |
+| **Aveexia** | Multi-tenant AI customer service, conversation orchestration, human handoff and commerce integrations | [Product](https://aveexia.com) · [Case study](https://abdihersii.vercel.app/projects/vexai) |
+| **Cohmi** | Real-time human/agent workspace, SQLite, WebSockets and 13 MCP tools; private product preview | [Case study](https://abdihersii.vercel.app/projects/cohmi) |
+| **npgot** | Browser-based OpenAPI-to-MCP generator, deterministic tool ranking and risk classification | [Source](https://github.com/Abdihersii/npgot) · [Live demo](https://abdihersii.github.io/npgot/) |
+| **Agent Permit** | Experimental Ed25519 task-scoped authorization primitives and exact grant verification | [Source](https://github.com/Abdihersii/agent-permit) · [Case study](https://abdihersii.vercel.app/projects/agent-permit) |
+| **Robot Routing Lab** | C++20 BFS/A*, time-indexed route reservations, deterministic battery and fault telemetry | [Source](https://github.com/Abdihersii/robot-routing-lab) · [Interactive replay](https://abdihersii.github.io/robot-routing-lab/) |
+| **Compute Lease Lab** | Go concurrency, atomic capacity allocation, expiring leases and local persistence | [Source](https://github.com/Abdihersii/compute-lease-lab) · [Case study](https://abdihersii.vercel.app/projects/compute-lease) |
+
+## Systems labs & research
+
+| Project | Scope | Explore |
+| --- | --- | --- |
+| Grid Dispatch Lab | C++20 time-series dispatch, battery constraints and synthetic scenario comparison | [Source](https://github.com/Abdihersii/grid-dispatch-lab) · [Report](https://abdihersii.github.io/grid-dispatch-lab/) |
+| NOEMA | Deterministic procedural landscapes, Canvas 2D and local Web Audio | [Source](https://github.com/Abdihersii/Noema) · [Demo](https://abdihersii.github.io/Noema/) |
+| Boundary Security | Private experimental authorization regression verification | [Case study](https://abdihersii.vercel.app/projects/boundary-security) |
+| Post-Quantum Inventory | Private local X.509 certificate and algorithm inventory | [Case study](https://abdihersii.vercel.app/projects/post-quantum-inventory) |
+| Sovereign AI Cloud | Private simulated region-constrained job scheduling, persistence and recovery | [Case study](https://abdihersii.vercel.app/projects/sovereign-scheduler) |
+| Construction OS | Private critical-path scheduling and exact cost modeling prototype | [Case study](https://abdihersii.vercel.app/projects/construction-scheduling) |
 
 ## Engineering focus
 
-- **AI systems:** agent orchestration, knowledge retrieval, voice, tool integration and human-in-the-loop workflows.
-- **Backend:** Python, FastAPI, Node.js, REST APIs, PostgreSQL, Prisma and Supabase.
-- **Frontend:** TypeScript, React, Next.js, Tailwind CSS and accessible responsive interfaces.
+- **AI systems:** agent orchestration, knowledge retrieval, voice, MCP, tool integration and human-in-the-loop workflows.
+- **Backend and infrastructure:** Go, Python, FastAPI, Node.js, REST APIs, PostgreSQL, SQLite and Supabase.
+- **Systems programming:** C++20, deterministic algorithms, concurrency, resource allocation and simulations.
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS and responsive interfaces.
 - **Reliability:** automated testing, tenant isolation, authorization boundaries, idempotency and operational observability.
-- **Exploration:** Go, developer infrastructure, API compatibility and applied security.
+
+## Client work & education
+
+Selected client and internship cases include [TyraKök](https://abdihersii.vercel.app/projects/tyrakok) and [PodManager AI](https://abdihersii.vercel.app/projects/podmanager-ai). Additional public coursework covers REST APIs, React, data fetching, Firebase and automated testing. See the [complete portfolio](https://abdihersii.vercel.app/#projects) for the categorized catalogue.
 
 ## How I approach engineering
 
 ```mermaid
 flowchart LR
-    A[Understand the problem] --> B[Design contracts]
+    A[Understand] --> B[Design contracts]
     B --> C[Implement]
     C --> D[Test and review]
     D --> E[Ship and observe]
     E --> A
 ```
 
-I aim to document trade-offs, separate experimental prototypes from production systems, and protect client and proprietary source code. Public repositories and product links above are intentionally distinguished.
+I document trade-offs and distinguish working prototypes from production systems. Public labs use synthetic examples; client and proprietary source code remains private. Experimental security and simulation projects are not production safety or security certifications.
 
-## Contact
-
-Open to discussing software engineering, AI integration and developer tooling opportunities.
-
-[Portfolio](https://abdihersii.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdirahman-hersi-10a0891b0)
+[Explore the portfolio](https://abdihersii.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/abdirahman-hersi-10a0891b0)

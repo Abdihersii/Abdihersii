@@ -18,6 +18,10 @@ Building software across AI products, developer tooling, backend infrastructure 
 | [Compute Lease Lab](https://github.com/Abdihersii/compute-lease-lab) | Go concurrency and capacity allocation | [Code](https://github.com/Abdihersii/compute-lease-lab) |
 | [Grid Dispatch Lab](https://github.com/Abdihersii/grid-dispatch-lab) | C++ energy dispatch and storage simulation | [Demo](https://abdihersii.github.io/grid-dispatch-lab/) |
 | [NOEMA](https://github.com/Abdihersii/Noema) | Procedural landscapes and audio | [Demo](https://abdihersii.github.io/Noema/) |
+| [Agent Trace Lab](https://github.com/Abdihersii/agent-trace-lab) | Offline trace regression and recorded-response replay in Go | [Code](https://github.com/Abdihersii/agent-trace-lab) |
+| [RestoreProof](https://abdihersii.vercel.app/projects/restoreproof?lang=en) | Local ZIP integrity verification and evidence receipts | [Case](https://abdihersii.vercel.app/projects/restoreproof?lang=en) |
+| [CyberCheck](https://abdihersii.vercel.app/projects/cybercheck?lang=en) | Security self-assessment and remediation planning | [Case](https://abdihersii.vercel.app/projects/cybercheck?lang=en) |
+| [ReverseHire Market](https://abdihersii.vercel.app/projects/reversehire?lang=en) | Candidate-controlled matching and SQLite state transitions | [Case](https://abdihersii.vercel.app/projects/reversehire?lang=en) |
 
 Additional research, client work and coursework are documented in the [full project gallery](https://abdihersii.vercel.app/?lang=en#projects).
 

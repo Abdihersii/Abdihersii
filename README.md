@@ -12,6 +12,7 @@ I build end-to-end software: AI agents, developer tooling, APIs, integrations an
 | --- | --- | --- |
 | [Aveexia](https://aveexia.com) | Multi-tenant AI customer service, conversation orchestration, human handoff and commerce integrations | Product website · private source |
 | [npgot](https://github.com/Abdihersii/npgot) | Browser-based OpenAPI-to-MCP generator with deterministic tool ranking, Zod contracts and action risk classification | Public source |
+| [NOEMA](https://github.com/Abdihersii/Noema) | Deterministic procedural landscapes, Canvas 2D animation and opt-in Web Audio synthesis, with no runtime dependencies | [Live demo](https://abdihersii.github.io/Noema/) · MIT |
 | [TyraKök](https://www.tyrakok.se) | Client website, conditional lead qualification and workflow integration | Client website · private source |
 | [The Photo Repository](https://github.com/Abdihersii/fed24-api-uppgift-1-Abdihersii) | REST API, relational data modeling and input validation | Public coursework |
 | [Cinema Index](https://github.com/Abdihersii/fed24-js2-uppgift-2-Abdihersii) | API-driven React interface, query caching and asynchronous states | Public coursework |
